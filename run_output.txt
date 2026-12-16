@@ -1,0 +1,28 @@
+Dataset shape: (500, 3)
+          sqft   rooms  price_lakh
+count   500.00  500.00      500.00
+mean   1997.51    2.90      107.96
+std     858.10    1.41       44.30
+min     515.00    1.00       24.82
+25%    1286.00    2.00       71.65
+50%    1983.50    3.00      107.29
+75%    2750.25    4.00      144.78
+max    3495.00    6.00      207.02
+
+Train/Val/Test sizes: 400/50/50
+
+Intercept : 5.5554
+Coef sqft : 0.04589
+Coef rooms: 3.7176
+
+TRAIN -> MAE=6.3510, MSE=65.5163, RMSE=8.0942, R2=0.9657
+
+VALIDATION -> MAE=5.2586, MSE=39.7606, RMSE=6.3056, R2=0.9763
+
+TEST -> MAE=6.2719, MSE=71.1476, RMSE=8.4349, R2=0.9706
+
+Sample predictions:
+  850 sq ft, 2 rooms -> Rs. 52.00 lakh
+  1200 sq ft, 3 rooms -> Rs. 71.78 lakh
+  1800 sq ft, 4 rooms -> Rs. 103.04 lakh
+  2500 sq ft, 5 rooms -> Rs. 138.88 lakh
